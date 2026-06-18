@@ -1,0 +1,591 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_151646_store.steampowered.com.jpeg);
+}
+
+.NAVBAR {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-evenly;
+    padding: 10px;
+    width: 100%;
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_154110_store.steampowered.com.jpeg);
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.steam {
+    width: 170px;
+}
+
+.ustanovka {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    background-color: rgb(192, 255, 97);
+    color: rgb(104, 104, 104);
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border: none;
+}
+
+.install {
+    width: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.a {
+    color: white;
+    text-decoration: none;
+}
+
+.poderjka {
+    margin: 10px;
+    display: flex;
+    width: 70%;
+    margin: auto;
+}
+
+.h3 {
+    margin: 10px;
+    color: white;
+    font-size: 34px;
+}
+
+.kabut {
+    margin: 10px;
+    font-size: 20px;
+    color: dodgerblue;
+}
+
+.gray {
+    color: gainsboro;
+    margin: 5px;
+}
+
+.kab {
+    background-color: dodgerblue;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+::placeholder {
+    font-size: 14px;
+}
+
+.hamu {
+    padding: 20px;
+    background-image: url(/pictures/Снимок\ экрана_29-5-2026_21018_help.steampowered.com.jpeg);
+}
+
+.gra {
+    background-color: rgb(92, 91, 91);
+    color: white;
+    padding: 10px 30px;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+.boto {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.kartochko {
+    padding-left: 230px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-bottom: 1px solid dodgerblue;
+    width: 100%;
+}
+
+.cs2 {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 30px;
+    justify-content: space-evenly;
+    margin: 3px;
+}
+
+.pubg {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 30px;
+    justify-content: space-evenly;
+    margin: 3px;
+}
+
+.h4 {
+    font-size: 18px;
+}
+
+.dota2 {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    margin: 3px;
+    gap: 110px;
+
+}
+
+.h3 {
+    font-size: 19px;
+}
+
+.dotaa {
+    margin: 12px;
+}
+
+.miw {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 45px;
+    justify-content: space-evenly;
+    margin: 3px;
+}
+
+.let {
+    margin: 3px;
+}
+
+h1 {
+    color: white;
+}
+
+.igri {
+    padding-left: 230px;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    border-bottom: 1px solid dodgerblue;
+}
+
+.prog {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 170px;
+    justify-content: start;
+    margin: 3px;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.h6 {
+    margin: 8px;
+    font-size: 16px;
+}
+
+.pokupki {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 265px;
+    justify-content: start;
+    margin: 3px;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.pok {
+    margin: 12px;
+    font-size: 16px;
+}
+
+.moy {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 265px;
+    margin: 3px;
+    justify-content: start;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.moyakk {
+    margin: 8px;
+    font-size: 12px;
+}
+
+.obmen {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 80px;
+    margin: 3px;
+    justify-content: space-around;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.ooo {
+    font-size: 11px;
+}
+
+.klient {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 255px;
+    margin: 3px;
+    justify-content: start;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.yosik {
+    margin: 8px;
+    font-size: 14px;
+}
+
+.soob {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 220px;
+    margin: 3px;
+    justify-content: space-around;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.sob {
+    margin: 3px;
+    font-size: 12px;
+}
+
+.ust {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 245px;
+    margin: 3px;
+    justify-content: space-around;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.wta {
+    padding-left: 230px;
+}
+
+.STEAM {
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+    display: flex;
+    height: 60px;
+    align-items: center;
+    width: 400px;
+    gap: 205px;
+    margin: 3px;
+    justify-content: space-around;
+    background-image: url(/pictures/Снимок\ экрана_3-6-2026_203444_help.steampowered.com.jpeg);
+}
+
+.SNYAL {
+    margin: 8px;
+    font-size: 12px;
+}
+
+input {
+    padding: 20px;
+    width: 400px;
+    border: 1px solid black;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.oxiron {
+
+    width: 100%;
+    display: flex;
+    padding: 10px;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_1624_store.steampowered.com.jpeg);
+}
+
+.logooo {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+
+}
+
+.xamaw {
+    display: flex;
+    gap: 60px;
+    padding-left: 60px;
+}
+
+.graymon {
+    width: 250px;
+    color: lightslategrey;
+
+}
+
+.steam1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.t {
+    color: lightslategrey;
+}
+
+.Valve {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.aav {
+    color: lightslategrey;
+}
+
+.pravo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.r1 {
+    font-size: 17px;
+}
+
+.dd {
+    color: lightslategrey;
+}
+
+.dopol {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.dop {
+    font-size: 16px;
+}
+
+.inn {
+    display: none;
+}
+
+@media(max-width:700px) {
+    .NAVBAR {
+        width: 380px;
+    }
+
+    .a {
+        display: none;
+    }
+
+    .ustanovka {
+        display: none;
+    }
+
+    .poderjka {
+        width: 100%;
+        margin: auto;
+    }
+
+    .gray {
+        width: 300px;
+    }
+
+    .boto {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .kab {
+        margin: 0px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .kartochko {
+        padding-left: 5px;
+    }
+
+    .cs2 {
+        width: 100%;
+    }
+
+    .h8 {
+        font-size: 19px;
+    }
+
+    .pubg {
+        width: 100%;
+    }
+
+    .h4 {
+        font-size: 12px;
+    }
+
+    .dota2 {
+        display: flex;
+        gap: 70px;
+        width: 100%;
+    }
+
+    .h3 {
+        font-size: 18px;
+    }
+
+    .miw {
+        display: flex;
+        gap: 60px;
+        width: 100%;
+    }
+
+    .h9 {
+        font-size: 15px;
+    }
+
+    .igri {
+        padding-left: 5px;
+    }
+
+    .prog {
+        width: 100%;
+    }
+
+    .h6 {
+        font-size: 8px;
+    }
+
+    .pokupki {
+        display: flex;
+        gap: 190px;
+        width: 100%;
+    }
+
+    .pok {
+        font-size: 14px;
+    }
+
+    .moy {
+        display: flex;
+        gap: 198px;
+        width: 100%;
+    }
+
+    .moyakk {
+        font-size: 10px;
+    }
+
+    .obmen {
+        width: 100%;
+    }
+
+    .ooo {
+        margin: 2px;
+        font-size: 7px;
+    }
+
+    .klient {
+        display: flex;
+        gap: 199px;
+        width: 100%;
+    }
+
+    .yosik {
+        font-size: 9px;
+    }
+
+    .soob {
+        display: flex;
+        gap: 199px;
+        width: 100%;
+    }
+
+    .sob {
+        font-size: 7px;
+    }
+
+    .ust {
+        display: flex;
+        gap: 199px;
+        width: 100%;
+    }
+
+    .wta {
+        padding: 5px;
+    }
+
+    .STEAM {
+        width: 100%;
+    }
+
+    .SNYAL {
+        font-size: 7px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .oxiron {
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+        width: 380px;
+    }
+
+    .xamaw {
+        padding-left: 0px;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .steam1 {
+        padding-left: -110px;
+    }
+}

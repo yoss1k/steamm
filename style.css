@@ -1,0 +1,1012 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_151646_store.steampowered.com.jpeg);
+}
+
+.NAVBAR {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: space-evenly;
+    padding: 10px;
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_154110_store.steampowered.com.jpeg);
+}
+
+.poloska {
+    display: none;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.steam {
+    width: 170px;
+}
+
+.ustanovka {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+button {
+    background-color: rgb(192, 255, 97);
+    color: rgb(104, 104, 104);
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border: none;
+}
+
+.install {
+    width: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.a {
+    color: white;
+    text-decoration: none;
+}
+
+.html {
+    display: none;
+}
+
+.prosmotr {
+    position: sticky;
+    top: 0px;
+    display: flex;
+    align-items: center;
+    padding-left: 230px;
+    z-index: 100;
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_154110_store.steampowered.com.jpeg);
+}
+
+.mediada {
+    display: none;
+}
+
+input {
+    width: 300px;
+    padding: 5px;
+    background-image: url(/pictures/Снимок\ экрана_23-5-2026_155229_store.steampowered.com.jpeg);
+}
+
+.tag {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+}
+
+.a1 {
+    font-size: 14px;
+}
+
+
+video {
+    width: 100%;
+}
+
+.cs2 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.glavar {
+    display: flex;
+    box-shadow: 0px 0px 10px 0px;
+    border: 2px solid white;
+    width: 1000px;
+    margin-top: 10px;
+    height: 400px;
+
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+h2 {
+    color: white;
+    font-size: 13px;
+}
+
+h1 {
+    color: white;
+    font-size: 24px;
+}
+
+h3 {
+    color: white;
+    font-size: 18px;
+
+}
+
+.surato {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    img {
+        width: 47%;
+        height: 50px;
+        object-fit: cover;
+
+    }
+}
+
+.cs22 {
+    object-fit: cover;
+    width: 500px;
+}
+
+.personaji {
+    width: 200px;
+}
+
+.teror {
+    width: 200px;
+    height: 113px;
+}
+
+.tepo {
+    width: 200px;
+}
+
+.deagle {
+    width: 200px;
+}
+
+.windows {
+    width: 30px;
+}
+
+span {
+    color: white;
+}
+
+b {
+    color: white;
+    background-color: gray;
+    padding: 5px;
+    border-radius: 10px;
+}
+
+.surat {
+    width: 55%;
+
+}
+
+.karta {
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: start;
+    padding: 20px;
+    padding-left: 10px;
+}
+
+.cs22 {
+    width: 100%;
+    height: 100%;
+
+}
+
+.festival {
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+
+
+}
+
+.delfin {
+    border: 1px solid transparent;
+    box-shadow: 0px 0px 10px 0px;
+    transition: all 1s;
+}
+
+.delfin:hover {
+    border: 3px solid rgb(242, 0, 255);
+    transition: all 1s;
+    scale: 110%;
+}
+
+.aksiya {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.nedelya1 {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_15118_store.steampowered.com.jpeg);
+    padding: 10px;
+}
+
+.bel {
+    font-size: 14px;
+}
+
+.iun {
+    font-size: 12px;
+    margin: 5px;
+}
+
+.zelen {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_15459_store.steampowered.com.jpeg);
+    color: rgb(182, 255, 109);
+}
+
+.zelen1 {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_15459_store.steampowered.com.jpeg);
+    color: rgb(182, 255, 109);
+}
+
+.gray {
+    color: rgb(182, 255, 109);
+    background-color: rgb(37, 37, 37);
+}
+
+.gray2 {
+    color: rgb(182, 255, 109);
+    background-color: rgb(37, 37, 37);
+}
+
+.nedelya2 {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_15118_store.steampowered.com.jpeg);
+    padding: 10px;
+}
+
+.glavniy {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.den {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_151617_store.steampowered.com.jpeg);
+}
+
+.eeee {
+    display: flex;
+
+}
+
+.den2 {
+    background-image: url(/pictures/Снимок\ экрана_26-5-2026_151617_store.steampowered.com.jpeg)
+}
+
+.ta {
+    display: flex;
+    justify-content: space-between;
+}
+
+.categoriya {
+    position: relative;
+    margin-top: 50px;
+}
+
+.display {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.display {
+    display: flex;
+
+}
+
+.o {}
+
+.horizon6 {
+    width: 190px;
+    border-radius: 10px;
+}
+
+.u {
+
+
+    background-color: rgba(5, 5, 255, 0.619);
+}
+
+.dota {}
+
+.dotaa {
+    width: 60%;
+    border-radius: 10px;
+}
+
+.rdr {}
+
+.rdr2 {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.rdrr {
+
+
+    color: black;
+    font-size: 14px;
+}
+
+.freefire {
+    position: relative;
+}
+
+.garena {
+    width: 200px;
+    border-radius: 10px;
+}
+
+.ff {
+
+    color: black;
+    font-size: 14px;
+}
+
+.voyti {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(37, 37, 37);
+    padding: 20px;
+}
+
+.grr {
+    color: gray;
+    font-size: 19px;
+}
+
+.voyti1 {
+    border-radius: 10px;
+    padding: 10px;
+    color: rgb(150, 193, 86);
+
+}
+
+.ili {
+    color: gray;
+
+}
+
+.nov {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+.novinki {
+    color: white;
+    background-color: rgb(10, 218, 250);
+    padding: 20px 70px;
+    font-size: 20px;
+    border-radius: 18PX;
+}
+
+.skidki {
+    color: white;
+    background-color: rgb(10, 218, 250);
+    padding: 20px 70px;
+    font-size: 20px;
+    border-radius: 18PX;
+}
+
+.igri {
+    color: white;
+    background-color: rgb(10, 218, 250);
+    padding: 20px 40px;
+    border-radius: 10PX;
+    font-size: 18px;
+}
+
+.poiskk {
+    color: white;
+    background-color: rgb(10, 218, 250);
+    padding: 20px 70px;
+    border-radius: 10PX;
+    font-size: 18px;
+}
+
+.POP {}
+
+.do10 {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.do101 {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.usd2 {
+    background-color: rgb(160, 136, 2);
+    width: 300px;
+    height: 170px;
+}
+.zelen7{
+    font-size: 12px;
+    color: greenyellow;
+    background-color: green;
+}
+
+.gray7{
+    font-size: 12px;
+    color: red;
+    background-color: white;
+}
+.duym2 {
+    background-color: brown;
+    width: 300px;
+    height: 170px;
+}
+
+.seym3 {
+    background-color: brown;
+     width: 300px;
+    height: 170px;
+}
+
+.c4 {
+    background-color: brown;
+     width: 300px;
+    height: 170px;
+}
+
+.usd {
+    background-color: goldenrod;
+    gap: 10px;
+}
+
+.yakmm {
+    width: 300px;
+}
+
+.suym {
+    display: flex;
+    flex-direction: column;
+    background-color: cornflowerblue;
+    gap: 5px;
+    height: 170px;
+}
+
+.zelenr{
+    font-size: 12px;
+    color: greenyellow;
+    background-color: green;
+    
+}
+
+.grayr{
+    font-size: 12px;
+    color: red;
+    background-color: white;
+}
+.seym {
+    display: flex;
+    flex-direction: column;
+    background-color: tomato;
+    gap: 10px;
+
+}
+
+.c {
+    display: flex;
+    flex-direction: column;
+    background-color: chocolate;
+    gap: 10px;
+}
+
+.soz {}
+
+.chokadi {
+    display: flex;
+    justify-content: center;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_14381_store.steampowered.com.jpeg)
+}
+
+.stolbik {
+    display: flex;
+    gap: 20px;
+}
+
+.kab {
+    color: cadetblue;
+}
+
+.stolb {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_14381_store.steampowered.com.jpeg)
+}
+
+.yakmgish {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.prostoy {}
+
+.win {
+    display: flex;
+    align-items: center;
+    gap: 350px;
+}
+
+.dymgi {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_14381_store.steampowered.com.jpeg)
+}
+
+.wins {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.seymmm {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_14381_store.steampowered.com.jpeg)
+}
+
+.wind {
+    display: flex;
+    gap: 160px;
+}
+
+.windo {
+    display: flex;
+    gap: 366px;
+}
+
+.m {
+    color: white;
+}
+
+.oxiron {
+    display: flex;
+    padding: 10px;
+    background-image: url(/pictures/Снимок\ экрана_28-5-2026_1624_store.steampowered.com.jpeg);
+}
+
+.logooo {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+
+}
+
+.xamaw {
+    display: flex;
+    gap: 60px;
+    padding-left: 60px;
+}
+
+.graymon {
+    width: 250px;
+    color: lightslategrey;
+
+}
+
+.logotipo {}
+
+.steam1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.t {
+    color: lightslategrey;
+}
+
+.Valve {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+}
+
+.aav {
+    color: lightslategrey;
+}
+
+.pravo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.r1 {
+    font-size: 17px;
+}
+
+.dd {
+    color: lightslategrey;
+}
+
+.dopol {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+}
+
+.dop {
+    font-size: 16px;
+}
+
+.inn {
+    display: none;
+}
+
+.xamaw {
+    display: flex;
+}
+
+@media(max-width:700px) {
+    .NAVBAR {
+        width: 1100px;
+    }
+
+    .steam {
+        width: 100%;
+    }
+
+    .a {
+        display: none;
+    }
+
+    .ustanovka {
+        display: none;
+    }
+
+    .tag {
+        display: none;
+    }
+
+    .html {
+        margin-top: 10px;
+        display: block;
+        display: flex;
+        gap: 20px;
+        padding-left: 90px;
+    }
+
+    .ar {
+        font-size: 44px;
+    }
+
+    input {
+        display: none;
+    }
+
+    .video {
+        display: none;
+    }
+
+    .cs2 {
+        display: none;
+    }
+
+    .festival {
+        display: none;
+    }
+
+    .aksiya {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding-left: 50px;
+    }
+
+    .nedelya1 {
+        width: 1000px;
+    }
+
+    .bel {
+        font-size: 44px;
+    }
+
+    .y5 {
+        width: 100%;
+    }
+
+    .iun {
+        font-size: 34px;
+    }
+
+    .zelen2 {
+        background-image: url(/pictures/Снимок\ экрана_26-5-2026_15459_store.steampowered.com.jpeg);
+        color: rgb(182, 255, 109);
+        font-size: 44px;
+    }
+
+    .gray3 {
+        color: rgb(182, 255, 109);
+        background-color: rgb(37, 37, 37);
+        font-size: 44px;
+    }
+
+    .nedelya2 {
+        margin-top: 20px;
+        width: 1000px;
+    }
+
+    .oo2 {
+        width: 100%;
+    }
+
+    .den {
+        margin-top: 20px;
+        width: 1000px;
+    }
+
+    .deus {
+        width: 100%;
+    }
+
+    .den2 {
+        margin-top: 20px;
+        width: 1000px;
+    }
+
+    .mind {
+        width: 100%;
+    }
+
+    .eee {
+        font-size: 55px;
+    }
+
+    .zelen4 {
+        background-image: url(/pictures/Снимок\ экрана_26-5-2026_15459_store.steampowered.com.jpeg);
+        color: rgb(182, 255, 109);
+        font-size: 34px;
+        margin: 5px;
+    }
+
+    .gray5 {
+        margin: 5px;
+        color: rgb(182, 255, 109);
+        background-color: rgb(37, 37, 37);
+        font-size: 34px;
+    }
+
+    .gray4 {
+        color: rgb(182, 255, 109);
+        background-color: rgb(37, 37, 37);
+        font-size: 34px;
+        margin: 5px;
+    }
+
+    .categoriya {
+        display: none;
+        padding-left: 350px;
+    }
+
+    .voyti {
+        margin-top: 40px;
+        width: 1100px;
+    }
+
+    .grr {
+        font-size: 44px;
+    }
+
+    .bot {
+        padding-left: 460px;
+    }
+
+    .voyti1 {
+        padding: 20px 50px;
+        font-size: 24px;
+        margin-top: 10px;
+    }
+
+    .ili {
+        font-size: 44px;
+    }
+
+    .knopko {
+        margin-top: 20px;
+        flex-direction: column;
+        display: flex;
+        padding-left: 540px;
+    }
+
+    .nov {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .novinki {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        font-size: 33px;
+        width: 1000px;
+    }
+
+    .skidki {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        font-size: 33px;
+        width: 1000px;
+    }
+
+    .igri {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        width: 1000px;
+        font-size: 33px;
+        padding: 20px 70px;
+        border-radius: 10px;
+    }
+
+    .poiskk {
+        padding: 20px 100px;
+        display: flex;
+        justify-content: center;
+        font-size: 33px;
+        width: 1000px;
+    }
+
+    .do10 {
+        display: flex;
+        flex-direction: column;
+        padding-left: 40px;
+    }
+
+    .usd {
+        width: 1000px;
+        height: 520px;
+    }
+
+    .yakmm {
+        width: 100%;
+    }
+
+    .suym {
+        width: 1000px;
+        height: 524px;
+    }
+
+    .zelen7 {
+        background-image: url(/pictures/Снимок\ экрана_26-5-2026_15459_store.steampowered.com.jpeg);
+        color: rgb(182, 255, 109);
+        font-size: 34px;
+        margin: 10px;
+    }
+
+    .gray7 {
+        color: rgb(182, 255, 109);
+        background-color: rgb(37, 37, 37);
+        font-size: 34px;
+        margin: 5px;
+    }
+
+    .seym {
+        width: 1000px;
+        height: 520px;
+    }
+
+
+    .c {
+        width: 1000px;
+        height: 520px;
+    }
+
+    .kab {
+        display: none;
+    }
+
+    .stolb {
+        display: flex;
+        flex-direction: column;
+        width: 1100px;
+        margin-top: 20px;
+    }
+
+    .seymmm {
+        padding-right: 350px;
+        width: 1000px;
+    }
+
+    .do101 {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        padding-left: 30PX;
+    }
+
+    .usd2 {
+        background-color: rgb(160, 136, 2);
+        width: 1000px;
+        height: 520px;
+    }
+
+    .duym2 {
+        background-color: brown;
+        width: 1000px;
+        height: 520px;
+    }
+
+    .seym3 {
+        background-color: brown;
+        width: 1000px;
+        height: 520px;
+    }
+
+    .c4 {
+        background-color: brown;
+        width: 1000px;
+        height: 520px;
+    }
+
+    .oxiron {
+        margin-top: 20px;
+        width: 1100px;
+    }
+
+    .logooo {
+        width: 50%;
+    }
+
+    .Valve {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .pravo {
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .dopol {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+}
